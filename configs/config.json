@@ -1,0 +1,13 @@
+{
+    "domain": {"xmin":0,"xmax":1,"ymin":0,"ymax":1},
+    "grid": {"N":200,"eps":0.001},
+    "equation": {"rhs_type":"zero","expression":""},
+    "boundaries": {
+        "bottom":{"type":"constant","value":0},
+        "top":{"type":"constant","value":0},
+        "left":{"type":"constant","value":0},
+        "right":{"type":"constant","value":0}
+    },
+    "initial":{"type":"random","range":[0,1]},
+    "output":{"solution_file":"solution.txt","save_every":0}
+}
